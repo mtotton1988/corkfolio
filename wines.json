@@ -182,6 +182,21 @@
       "drink": "One of the earlier-drinking third growths, often good at eight to ten years, and it ages gracefully rather than dramatically."
     },
     {
+      "slug": "malescot-st-exupery",
+      "match": [
+        "malescot"
+      ],
+      "name": "Château Malescot St Exupéry",
+      "say": "ma-less-KOH sant eg-zoo-pay-REE",
+      "appellation": "Margaux",
+      "rank": "Troisième Cru Classé, 1855",
+      "grapes": "Cabernet Sauvignon-led, with a substantial Merlot component and small parts Cabernet Franc and Petit Verdot; the proportions move a good deal with the vintage",
+      "estate": "Twenty-eight hectares in scattered parcels around the town of Margaux, on the usual gravel croupes. The estate was close to derelict when the Zugers bought it in 1955 - barely seven hectares were still planted - so what stands today is largely a replanting, and the vines average around thirty-five years.",
+      "producer": "The Zuger family since 1955, with Jean-Luc Zuger in charge since 1994 and Michel Rolland consulting - the same hand as at Léoville Poyferré, and it shows in the same way. Around eighty per cent new oak and bottled unfiltered. La Dame de Malescot is the second wine.",
+      "style": "The most overtly perfumed of the Margaux in this cellar, and the ripest in framing: violets and cassis over a silky middle, where Brane-Cantenac is finer-boned and Issan cooler. Reserved and faintly lean in its first years, which misleads people into opening it early.",
+      "drink": "It needs six or seven years before the perfume arrives, and the better vintages go two decades beyond that. Not a wine to judge young."
+    },
+    {
       "slug": "brane-cantenac",
       "match": [
         "brane-cantenac"
