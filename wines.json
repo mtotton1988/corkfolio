@@ -257,6 +257,20 @@
       "drink": "Designed to drink earlier — good at six to eight years — but the structured vintages will run for twenty-five. Structured years and perfumed years behave quite differently, so a vertical here is genuinely instructive."
     },
     {
+      "slug": "kirwan",
+      "match": [
+        "kirwan"
+      ],
+      "name": "Château Kirwan",
+      "appellation": "Margaux",
+      "rank": "Troisième Cru Classé, 1855",
+      "grapes": "Cabernet Sauvignon-led with a large Merlot component, Cabernet Franc, and a share of Petit Verdot that is high by Médoc standards",
+      "estate": "Thirty-seven hectares on the Cantenac plateau, on one of the highest points in the appellation — Pyrenean gravel over clay, mapped by the estate into some twenty-nine distinct soil types. Roughly half the crop goes into the grand vin, more in the best years.",
+      "producer": "The Schÿler family, whose Bordeaux merchant house Schröder & Schÿler dates to 1739; they distributed the wine from 1902 and bought the property outright in the mid-1920s. Michel Rolland consulted from 1991 to 2005, Eric Boissenot since — a change of hand worth knowing when comparing vintages either side of it. Charmes de Kirwan is the second wine.",
+      "style": "Gravel-plateau Margaux with more frame than most: the Petit Verdot adds colour, spice and a firm edge, so this sits nearer Giscours in build than to the perfumed Brane-Cantenac or the cooler d'Issan. Dark-fruited and structured rather than overtly floral.",
+      "drink": "Slow by Margaux standards. Give the good vintages a decade before opening and expect the better ones to hold well beyond twenty years."
+    },
+    {
       "slug": "clinet",
       "match": [
         "clinet"
